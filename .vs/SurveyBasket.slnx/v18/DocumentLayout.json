@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Back-End\\SurveyBasket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\controllers\\pollscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\controllers\\pollscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\services\\pollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\services\\pollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\surveybasket.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\surveybasket.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|d:\\back-end\\surveybasket\\surveybasket\\openapitransformers\\bearersecurityschemetransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214FD48C-494A-56A4-341D-53BCAF1DF9D6}|SurveyBasket\\SurveyBasket.csproj|solutionrelative:surveybasket\\openapitransformers\\bearersecurityschemetransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PollService.cs",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\Services\\PollService.cs",
+              "RelativeDocumentMoniker": "SurveyBasket\\Services\\PollService.cs",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\Services\\PollService.cs",
+              "RelativeToolTip": "SurveyBasket\\Services\\PollService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:15:03.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PollsController.cs",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\Controllers\\PollsController.cs",
+              "RelativeDocumentMoniker": "SurveyBasket\\Controllers\\PollsController.cs",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\Controllers\\PollsController.cs",
+              "RelativeToolTip": "SurveyBasket\\Controllers\\PollsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:14:19.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SurveyBasket.csproj",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\SurveyBasket.csproj",
+              "RelativeDocumentMoniker": "SurveyBasket\\SurveyBasket.csproj",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\SurveyBasket.csproj",
+              "RelativeToolTip": "SurveyBasket\\SurveyBasket.csproj",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-12T06:03:07.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\Program.cs",
+              "RelativeDocumentMoniker": "SurveyBasket\\Program.cs",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\Program.cs",
+              "RelativeToolTip": "SurveyBasket\\Program.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:17:05.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\appsettings.json",
+              "RelativeDocumentMoniker": "SurveyBasket\\appsettings.json",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\appsettings.json",
+              "RelativeToolTip": "SurveyBasket\\appsettings.json",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T08:59:56.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "SurveyBasket\\DependencyInjection.cs",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\DependencyInjection.cs",
+              "RelativeToolTip": "SurveyBasket\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T06:55:25.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BearerSecuritySchemeTransformer.cs",
+              "DocumentMoniker": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\OpenApiTransformers\\BearerSecuritySchemeTransformer.cs",
+              "RelativeDocumentMoniker": "SurveyBasket\\OpenApiTransformers\\BearerSecuritySchemeTransformer.cs",
+              "ToolTip": "D:\\Back-End\\SurveyBasket\\SurveyBasket\\OpenApiTransformers\\BearerSecuritySchemeTransformer.cs",
+              "RelativeToolTip": "SurveyBasket\\OpenApiTransformers\\BearerSecuritySchemeTransformer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:04:47.661Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
